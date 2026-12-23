@@ -4,6 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablopereira2707)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablopereira27@gmail.com)
+[![Agendar Conversa](https://img.shields.io/badge/Agendar_Conversa-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://calendar.app.google/9YdaReGFenU9YUXdA)
 
 ---
 
